@@ -1,0 +1,21 @@
+# rebar3 build artifacts
+_build/
+rebar3.crashdump
+
+# Erlang/OTP artifacts
+*.beam
+*.dump
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# DETS database files (runtime data)
+*.dets
+
+# Logs
+*.log
